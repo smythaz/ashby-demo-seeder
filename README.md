@@ -1,71 +1,81 @@
-Ashby Demo Seeder
+# Ashby Demo Seeder
 
-Walkthrough video (3 min): placeholder
+**One command builds a realistic, repeatable recruiting demo environment for any industry.**
 
-A small tool that builds a realistic recruiting demo environment for a chosen industry, the same way every time. It generates jobs, candidates, applications, and hiring history for a regional hospital system or a fintech startup, checks that the data actually looks real, and loads it in the order an Ashby account needs.
+**Watch the 5-minute walkthrough:** _link goes here_
 
-It runs against a local mock I built from Ashby's public API docs (developers.ashbyhq.com), not a live Ashby account, since I don't have one. The calls, field names, and auth follow the docs, so pointing it at a real environment would mostly mean changing the URL and the key.
+---
 
-Quick start
+## What it does
 
-Python 3.10 or newer.
+Pick an industry, like a regional hospital system or a fintech startup, and the tool:
 
+1. **Generates** jobs, candidates, applications, and hiring history from a short settings file
+2. **Validates** the data so nothing fake-looking or broken gets through
+3. **Loads** it through an Ashby-style API, in the order a real account needs
+4. **Reports** what was created, with retries and failures called out
+
+It runs against a local stand-in I built from [Ashby's public API docs](https://developers.ashbyhq.com/), since I don't have an Ashby account. The calls, fields, and auth follow the docs.
+
+## Quick start
+
+```bash
 python -m venv .venv
-.venv\Scripts\activate          (Mac/Linux: source .venv/bin/activate)
+.venv\Scripts\activate             # Mac/Linux: source .venv/bin/activate
 pip install -r requirements.txt
 
-In one terminal, start the mock:
-
-python seeder/mock_api.py
-
-In a second terminal, build the hospital demo in one command (generate, validate, load):
-
-python seeder/load.py --profile hospital --today 2026-12-13 --reset
+python seeder/mock_api.py          # terminal 1: start the stand-in API
+python seeder/load.py --profile hospital --today 2026-12-13 --reset   # terminal 2
+```
 
 Then open http://127.0.0.1:5000/_state to see what was created.
 
-Other useful commands:
+| To do this | Run |
+| --- | --- |
+| Generate data only | `python seeder/generate.py --profile fintech` |
+| Check a dataset | `python seeder/validate.py data/fintech.json` |
+| Preview every call, send nothing | `python seeder/load.py --data data/fintech.json --dry-run` |
+| Watch it retry through errors | start the mock with `--fail-every 25` |
 
-What	Command
-Generate a dataset only	python seeder/generate.py --profile fintech --today 2026-12-13
-Check a dataset	python seeder/validate.py data/fintech.json
-See every call without sending anything	python seeder/load.py --data data/fintech.json --dry-run
-Watch the loader retry through rate limits	start the mock with --fail-every 25, then load as usual
-How it works
-Generate (seeder/generate.py): reads an industry profile from profiles/ and builds jobs, candidates, applications, and stage history.
-Validate (seeder/validate.py): runs 8 checks and stops anything that doesn't look real.
-Load (seeder/load.py): looks up the account's teams, locations, and interview stages, then creates jobs, candidates, applications, and stage moves, in that order.
-Report: prints what was created, how long it took, and anything that was retried or failed.
-ashby-demo-seeder/
-  profiles/        industry settings (hospital.json, fintech.json)
-  data/            generated datasets, plus a small hand-written sample.json
-  seeder/
-    fields.py      Ashby's required fields, written once
-    generate.py    builds a dataset from a profile
-    validate.py    the 8 checks
-    mock_api.py    local stand-in for the Ashby API
-    load.py        loads a dataset, or runs the whole pipeline with --profile
-  docs/
-    demo-readiness-checklist.md
-Design choices
-Same input, same demo. A profile, a seed, and a date always produce the identical file. Every rep gets the same environment, and a broken demo can be rebuilt exactly. Leave off --today and the dates move with the calendar instead, so demos stay fresh. That's the tradeoff, and the flag makes it a choice.
-A new industry is a settings file, not new code. The fintech profile is a copy of the hospital one with different jobs, cities, sources, stage names, and funnel. The generator didn't change.
-Each industry gets its own people. The seed is mixed with the profile name, so hospital and fintech don't share the same candidates.
-Realistic means more than fake names. Most candidates are early in the funnel and very few reach an offer. Dates move forward and never land in the future. Most people live near the job, with matching area codes. Archived candidates get partway through before they're archived.
-Safe by default. Every email is @example.com and every phone number is in the 555-0100 to 555-0199 range set aside for fiction, so nothing can reach a real person. The validator enforces it.
-Required fields live in one place. fields.py holds Ashby's required fields, copied from the docs. The validator, the mock, and the loader all read it.
-My file format stays readable; the loader translates. The data file uses names like "Nursing" and "Spokane, WA". The loader looks up the real IDs and maps each field to what Ashby expects.
-Load order matters, so the loader owns it. Jobs, then candidates, then applications, then stage moves (oldest first), with a lookup table from each record's ref to the ID the API returns. The mock rejects records loaded out of order, the same way a real API would.
-Look before you touch anything. --dry-run prints every call in order and sends nothing. --reset refuses to run against anything but the local mock.
-Things fail; the loader keeps going. Rate limits and server errors are retried with a growing wait. A record that still fails is logged, anything that depends on it is skipped, and the rest still loads.
-The mock behaves like the docs. Basic auth with the key as the username, 401 and 403 errors, required and unknown field checks, and the same list calls for teams, locations, interview plans, and stages. Reference data gets fixed IDs, so the same name gets the same ID on any machine.
-A Windows lesson. On Windows, localhost can try IPv6 first and wait about 2 seconds before falling back, on every call. With a couple hundred calls that turned a 1-second load into minutes. The tools use 127.0.0.1 instead.
-What I'd add next with real access
-Backdate each application's history through application.create's applicationHistory field. Right now stage moves land at the time they're loaded, so the timeline only lives in the data file.
-A cleanup step built on Ashby's own calls, since --reset only works on the mock.
-Send source through by looking up sourceId.
-More industries and languages (Faker supports other locales), plus a scheduled refresh so dates never go stale.
-Sample output
+## Highlights
+
+- **Same input, same demo.** A profile, seed, and date always rebuild the identical environment.
+- **New industry, no new code.** Fintech is just a second settings file.
+- **Realistic, not just random.** A believable hiring funnel, dates in order, local area codes.
+- **Safe by default.** Only `example.com` emails and 555-01xx phone numbers.
+- **Built for real APIs.** Right load order, ID lookups, retries, dry runs, and clear errors.
+
+<details>
+<summary><b>Design choices in detail</b></summary>
+
+<br>
+
+- **Repeatable vs. fresh.** Fixing `--today` gives an identical file every run; leaving it off keeps dates current. The flag makes it a choice.
+- **Each industry gets its own people.** The seed is mixed with the profile name, so hospital and fintech don't share candidates.
+- **Realistic funnel.** Most candidates are early in the process and very few reach an offer. Archived candidates get partway through first.
+- **Required fields live in one place.** `fields.py` holds Ashby's required fields, copied from the docs. The validator, mock, and loader all read it.
+- **Readable data, translated on load.** The data file uses names like "Nursing" and "Spokane, WA". The loader looks up the real IDs.
+- **Load order is owned by the loader.** Jobs, candidates, applications, then stage moves (oldest first), tracked through a lookup from each record's `ref` to its new ID.
+- **Look before you touch anything.** `--dry-run` sends nothing. `--reset` only works against the local mock.
+- **Failures don't stop the run.** Rate limits and server errors are retried with a growing wait; anything that still fails is logged and skipped.
+- **The stand-in follows the docs.** Basic auth, 401/403 errors, required and unknown field checks, and fixed IDs for teams, locations, and stages.
+- **A Windows lesson.** `localhost` can add a 2-second delay per call on Windows, so the tools use `127.0.0.1`.
+
+</details>
+
+## What I'd add next
+
+- Carry the full hiring timeline into Ashby through `application.create`'s `applicationHistory` field
+- A cleanup step built on Ashby's own calls
+- Send each candidate's source through `sourceId`
+- More industries and languages, plus a scheduled data refresh
+
+The [demo readiness checklist](docs/demo-readiness-checklist.md) covers how I'd get a new feature demo-ready before it ships.
+
+<details>
+<summary><b>Sample output</b></summary>
+
+```
 > python seeder/validate.py data/hospital.json
   PASS  Required fields
   PASS  Links between records
@@ -79,8 +89,29 @@ hospital.json: 8 of 8 checks passed.
 
 > python seeder/load.py --data data/hospital.json --reset
 Found 9 teams, 6 locations, 1 interview plan, 7 stages.
-
 Loaded hospital: 6 jobs, 82 candidates, 82 applications, 81 stage moves in 0.5s. 0 failures (0 retried).
-How I built it
+```
 
-I wrote a short spec first, then used Claude to draft each component and worked through it piece by piece: running it, reading it until I could explain every part, breaking it on purpose, and fixing what didn't hold up. A few of the design choices above came straight out of that testing.
+</details>
+
+<details>
+<summary><b>Project layout</b></summary>
+
+```
+profiles/        industry settings (hospital.json, fintech.json)
+data/            generated datasets, plus a hand-written sample.json
+seeder/
+  fields.py      Ashby's required fields, written once
+  generate.py    builds a dataset from a profile
+  validate.py    the 8 checks
+  mock_api.py    local stand-in for the Ashby API
+  load.py        loads a dataset, or runs everything with --profile
+docs/
+  demo-readiness-checklist.md
+```
+
+</details>
+
+## How I built it
+
+I wrote a short spec, then used Claude to draft each piece and worked through it myself: running it, reading it until I could explain every line, breaking it on purpose, and fixing what didn't hold up.
