@@ -1,0 +1,3 @@
+{"time": "2026-12-13T20:29:42+00:00", "call": "department.list", "status": 200}
+{"time": "2026-12-13T20:30:23+00:00", "call": "department.list", "status": 401}
+{"time": "2026-12-13T20:30:34+00:00", "call": "favicon.ico", "status": 401}
