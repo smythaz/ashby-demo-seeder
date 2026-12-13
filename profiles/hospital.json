@@ -1,0 +1,47 @@
+{
+  "profile": "hospital",
+  "displayName": "Regional hospital system",
+  "locale": "en_US",
+  "dateWindowDays": 60,
+  "daysBetweenStages": [1, 7],
+  "localCandidateShare": 0.8,
+
+  "locations": [
+    {"name": "Spokane, WA", "city": "Spokane", "region": "WA", "country": "USA", "areaCode": "509"},
+    {"name": "Tacoma, WA",  "city": "Tacoma",  "region": "WA", "country": "USA", "areaCode": "253"},
+    {"name": "Seattle, WA", "city": "Seattle", "region": "WA", "country": "USA", "areaCode": "206"}
+  ],
+
+  "teams": ["Nursing", "Pharmacy", "Clinical Support", "Patient Access"],
+
+  "jobs": [
+    {"title": "Registered Nurse, ICU",               "team": "Nursing",          "location": "Spokane, WA", "employmentType": "FullTime", "candidates": 18},
+    {"title": "Certified Nursing Assistant",         "team": "Nursing",          "location": "Tacoma, WA",  "employmentType": "PartTime", "candidates": 16},
+    {"title": "Pharmacist",                          "team": "Pharmacy",         "location": "Tacoma, WA",  "employmentType": "FullTime", "candidates": 10},
+    {"title": "Medical Assistant",                   "team": "Clinical Support", "location": "Seattle, WA", "employmentType": "FullTime", "candidates": 14},
+    {"title": "Patient Access Representative",       "team": "Patient Access",   "location": "Spokane, WA", "employmentType": "FullTime", "candidates": 12},
+    {"title": "Travel Nurse, Emergency Department",  "team": "Nursing",          "location": "Seattle, WA", "employmentType": "Contract", "candidates": 12}
+  ],
+
+  "sources": {
+    "Indeed": 30,
+    "Referral": 20,
+    "Company Website": 20,
+    "LinkedIn": 15,
+    "Nursing Job Board": 10,
+    "Agency": 5
+  },
+
+  "stages": ["Application Review", "Phone Screen", "Hiring Manager Interview", "Panel Interview", "Offer", "Hired"],
+  "archivedStage": "Archived",
+
+  "funnel": {
+    "Application Review": 45,
+    "Phone Screen": 20,
+    "Hiring Manager Interview": 12,
+    "Panel Interview": 8,
+    "Offer": 3,
+    "Hired": 2,
+    "Archived": 10
+  }
+}

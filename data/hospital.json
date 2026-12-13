@@ -1,0 +1,2345 @@
+{
+  "profile": "hospital",
+  "seed": 42,
+  "generatedAt": "2026-12-13",
+  "jobs": [
+    {
+      "ref": "job-01",
+      "title": "Registered Nurse, ICU",
+      "team": "Nursing",
+      "location": "Spokane, WA",
+      "employmentType": "FullTime"
+    },
+    {
+      "ref": "job-02",
+      "title": "Certified Nursing Assistant",
+      "team": "Nursing",
+      "location": "Tacoma, WA",
+      "employmentType": "PartTime"
+    },
+    {
+      "ref": "job-03",
+      "title": "Pharmacist",
+      "team": "Pharmacy",
+      "location": "Tacoma, WA",
+      "employmentType": "FullTime"
+    },
+    {
+      "ref": "job-04",
+      "title": "Medical Assistant",
+      "team": "Clinical Support",
+      "location": "Seattle, WA",
+      "employmentType": "FullTime"
+    },
+    {
+      "ref": "job-05",
+      "title": "Patient Access Representative",
+      "team": "Patient Access",
+      "location": "Spokane, WA",
+      "employmentType": "FullTime"
+    },
+    {
+      "ref": "job-06",
+      "title": "Travel Nurse, Emergency Department",
+      "team": "Nursing",
+      "location": "Seattle, WA",
+      "employmentType": "Contract"
+    }
+  ],
+  "candidates": [
+    {
+      "ref": "cand-001",
+      "name": "Nancy Barber",
+      "email": "nancy.barber@example.com",
+      "phoneNumber": "206-555-0166",
+      "location": {
+        "city": "Seattle",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-002",
+      "name": "Valerie Hart",
+      "email": "valerie.hart@example.com",
+      "phoneNumber": "509-555-0183",
+      "location": {
+        "city": "Spokane",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-003",
+      "name": "Veronica Anderson",
+      "email": "veronica.anderson@example.com",
+      "phoneNumber": "509-555-0170",
+      "location": {
+        "city": "Spokane",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-004",
+      "name": "Stephen Howard",
+      "email": "stephen.howard@example.com",
+      "phoneNumber": "509-555-0145",
+      "location": {
+        "city": "Spokane",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-005",
+      "name": "Jonathan Morris",
+      "email": "jonathan.morris@example.com",
+      "phoneNumber": "206-555-0113",
+      "location": {
+        "city": "Seattle",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-006",
+      "name": "Emily Glover",
+      "email": "emily.glover@example.com",
+      "phoneNumber": "509-555-0173",
+      "location": {
+        "city": "Spokane",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-007",
+      "name": "Brenda Perez",
+      "email": "brenda.perez@example.com",
+      "phoneNumber": "509-555-0186",
+      "location": {
+        "city": "Spokane",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-008",
+      "name": "Mark Clarke",
+      "email": "mark.clarke@example.com",
+      "phoneNumber": "206-555-0163",
+      "location": {
+        "city": "Seattle",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-009",
+      "name": "Michael Matthews",
+      "email": "michael.matthews@example.com",
+      "phoneNumber": "253-555-0157",
+      "location": {
+        "city": "Tacoma",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-010",
+      "name": "Thomas Diaz",
+      "email": "thomas.diaz@example.com",
+      "phoneNumber": "509-555-0181",
+      "location": {
+        "city": "Spokane",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-011",
+      "name": "Melanie Boyd",
+      "email": "melanie.boyd@example.com",
+      "phoneNumber": "509-555-0178",
+      "location": {
+        "city": "Spokane",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-012",
+      "name": "Daniel Harris",
+      "email": "daniel.harris@example.com",
+      "phoneNumber": "509-555-0144",
+      "location": {
+        "city": "Spokane",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-013",
+      "name": "Amanda Hicks",
+      "email": "amanda.hicks@example.com",
+      "phoneNumber": "206-555-0157",
+      "location": {
+        "city": "Seattle",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-014",
+      "name": "Bailey Lozano",
+      "email": "bailey.lozano@example.com",
+      "phoneNumber": "509-555-0111",
+      "location": {
+        "city": "Spokane",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-015",
+      "name": "Jennifer Smith",
+      "email": "jennifer.smith@example.com",
+      "phoneNumber": "206-555-0180",
+      "location": {
+        "city": "Seattle",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-016",
+      "name": "Maria Peck",
+      "email": "maria.peck@example.com",
+      "phoneNumber": "509-555-0163",
+      "location": {
+        "city": "Spokane",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-017",
+      "name": "Katie Williams",
+      "email": "katie.williams@example.com",
+      "phoneNumber": "509-555-0140",
+      "location": {
+        "city": "Spokane",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-018",
+      "name": "Rhonda Berry",
+      "email": "rhonda.berry@example.com",
+      "phoneNumber": "509-555-0182",
+      "location": {
+        "city": "Spokane",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-019",
+      "name": "Sarah Bryant",
+      "email": "sarah.bryant@example.com",
+      "phoneNumber": "253-555-0139",
+      "location": {
+        "city": "Tacoma",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-020",
+      "name": "Anthony Barnes",
+      "email": "anthony.barnes@example.com",
+      "phoneNumber": "253-555-0126",
+      "location": {
+        "city": "Tacoma",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-021",
+      "name": "Raymond Clements",
+      "email": "raymond.clements@example.com",
+      "phoneNumber": "253-555-0111",
+      "location": {
+        "city": "Tacoma",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-022",
+      "name": "Kristin Randall",
+      "email": "kristin.randall@example.com",
+      "phoneNumber": "509-555-0175",
+      "location": {
+        "city": "Spokane",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-023",
+      "name": "Amber Simmons",
+      "email": "amber.simmons@example.com",
+      "phoneNumber": "253-555-0140",
+      "location": {
+        "city": "Tacoma",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-024",
+      "name": "April Clark",
+      "email": "april.clark@example.com",
+      "phoneNumber": "253-555-0125",
+      "location": {
+        "city": "Tacoma",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-025",
+      "name": "Dana Brown",
+      "email": "dana.brown@example.com",
+      "phoneNumber": "253-555-0106",
+      "location": {
+        "city": "Tacoma",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-026",
+      "name": "Joshua Bass",
+      "email": "joshua.bass@example.com",
+      "phoneNumber": "253-555-0104",
+      "location": {
+        "city": "Tacoma",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-027",
+      "name": "Kelly Rowe",
+      "email": "kelly.rowe@example.com",
+      "phoneNumber": "253-555-0194",
+      "location": {
+        "city": "Tacoma",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-028",
+      "name": "Diana Williamson",
+      "email": "diana.williamson@example.com",
+      "phoneNumber": "253-555-0153",
+      "location": {
+        "city": "Tacoma",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-029",
+      "name": "Connie Phillips",
+      "email": "connie.phillips@example.com",
+      "phoneNumber": "253-555-0199",
+      "location": {
+        "city": "Tacoma",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-030",
+      "name": "Robin Fritz",
+      "email": "robin.fritz@example.com",
+      "phoneNumber": "253-555-0185",
+      "location": {
+        "city": "Tacoma",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-031",
+      "name": "Eric Combs",
+      "email": "eric.combs@example.com",
+      "phoneNumber": "253-555-0185",
+      "location": {
+        "city": "Tacoma",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-032",
+      "name": "Kathryn Kane",
+      "email": "kathryn.kane@example.com",
+      "phoneNumber": "509-555-0113",
+      "location": {
+        "city": "Spokane",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-033",
+      "name": "Lee Holland",
+      "email": "lee.holland@example.com",
+      "phoneNumber": "253-555-0164",
+      "location": {
+        "city": "Tacoma",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-034",
+      "name": "Shawn James",
+      "email": "shawn.james@example.com",
+      "phoneNumber": "253-555-0117",
+      "location": {
+        "city": "Tacoma",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-035",
+      "name": "Kayla Lynch",
+      "email": "kayla.lynch@example.com",
+      "phoneNumber": "253-555-0137",
+      "location": {
+        "city": "Tacoma",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-036",
+      "name": "Christopher Harvey",
+      "email": "christopher.harvey@example.com",
+      "phoneNumber": "253-555-0108",
+      "location": {
+        "city": "Tacoma",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-037",
+      "name": "Meagan Briggs",
+      "email": "meagan.briggs@example.com",
+      "phoneNumber": "253-555-0197",
+      "location": {
+        "city": "Tacoma",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-038",
+      "name": "Andrea Sullivan",
+      "email": "andrea.sullivan@example.com",
+      "phoneNumber": "253-555-0104",
+      "location": {
+        "city": "Tacoma",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-039",
+      "name": "Trevor Castaneda",
+      "email": "trevor.castaneda@example.com",
+      "phoneNumber": "253-555-0119",
+      "location": {
+        "city": "Tacoma",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-040",
+      "name": "Raymond Clark",
+      "email": "raymond.clark@example.com",
+      "phoneNumber": "253-555-0194",
+      "location": {
+        "city": "Tacoma",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-041",
+      "name": "Tyler Bryant",
+      "email": "tyler.bryant@example.com",
+      "phoneNumber": "253-555-0103",
+      "location": {
+        "city": "Tacoma",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-042",
+      "name": "John Greer",
+      "email": "john.greer@example.com",
+      "phoneNumber": "253-555-0118",
+      "location": {
+        "city": "Tacoma",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-043",
+      "name": "Craig Reynolds",
+      "email": "craig.reynolds@example.com",
+      "phoneNumber": "253-555-0102",
+      "location": {
+        "city": "Tacoma",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-044",
+      "name": "Lawrence Merritt",
+      "email": "lawrence.merritt@example.com",
+      "phoneNumber": "509-555-0108",
+      "location": {
+        "city": "Spokane",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-045",
+      "name": "Megan Pham",
+      "email": "megan.pham@example.com",
+      "phoneNumber": "253-555-0182",
+      "location": {
+        "city": "Tacoma",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-046",
+      "name": "Ronnie Brown",
+      "email": "ronnie.brown@example.com",
+      "phoneNumber": "206-555-0134",
+      "location": {
+        "city": "Seattle",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-047",
+      "name": "Danielle Wilson",
+      "email": "danielle.wilson@example.com",
+      "phoneNumber": "509-555-0103",
+      "location": {
+        "city": "Spokane",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-048",
+      "name": "Jason Webster",
+      "email": "jason.webster@example.com",
+      "phoneNumber": "253-555-0136",
+      "location": {
+        "city": "Tacoma",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-049",
+      "name": "Larry Kelly",
+      "email": "larry.kelly@example.com",
+      "phoneNumber": "206-555-0186",
+      "location": {
+        "city": "Seattle",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-050",
+      "name": "Shannon Robinson",
+      "email": "shannon.robinson@example.com",
+      "phoneNumber": "206-555-0182",
+      "location": {
+        "city": "Seattle",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-051",
+      "name": "Jason Jones",
+      "email": "jason.jones@example.com",
+      "phoneNumber": "206-555-0143",
+      "location": {
+        "city": "Seattle",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-052",
+      "name": "Lisa White",
+      "email": "lisa.white@example.com",
+      "phoneNumber": "206-555-0106",
+      "location": {
+        "city": "Seattle",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-053",
+      "name": "Christopher Frost",
+      "email": "christopher.frost@example.com",
+      "phoneNumber": "253-555-0194",
+      "location": {
+        "city": "Tacoma",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-054",
+      "name": "Eileen Campbell",
+      "email": "eileen.campbell@example.com",
+      "phoneNumber": "509-555-0178",
+      "location": {
+        "city": "Spokane",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-055",
+      "name": "Mary Le",
+      "email": "mary.le@example.com",
+      "phoneNumber": "206-555-0162",
+      "location": {
+        "city": "Seattle",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-056",
+      "name": "William Wheeler",
+      "email": "william.wheeler@example.com",
+      "phoneNumber": "206-555-0198",
+      "location": {
+        "city": "Seattle",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-057",
+      "name": "Pamela Smith",
+      "email": "pamela.smith@example.com",
+      "phoneNumber": "253-555-0182",
+      "location": {
+        "city": "Tacoma",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-058",
+      "name": "Kevin Edwards",
+      "email": "kevin.edwards@example.com",
+      "phoneNumber": "206-555-0185",
+      "location": {
+        "city": "Seattle",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-059",
+      "name": "Jennifer Johnson",
+      "email": "jennifer.johnson@example.com",
+      "phoneNumber": "509-555-0147",
+      "location": {
+        "city": "Spokane",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-060",
+      "name": "John Roth",
+      "email": "john.roth@example.com",
+      "phoneNumber": "509-555-0187",
+      "location": {
+        "city": "Spokane",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-061",
+      "name": "James Rivera",
+      "email": "james.rivera@example.com",
+      "phoneNumber": "509-555-0157",
+      "location": {
+        "city": "Spokane",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-062",
+      "name": "Julie Paul",
+      "email": "julie.paul@example.com",
+      "phoneNumber": "509-555-0155",
+      "location": {
+        "city": "Spokane",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-063",
+      "name": "Michael Rivera",
+      "email": "michael.rivera@example.com",
+      "phoneNumber": "509-555-0197",
+      "location": {
+        "city": "Spokane",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-064",
+      "name": "Brett Nelson",
+      "email": "brett.nelson@example.com",
+      "phoneNumber": "206-555-0129",
+      "location": {
+        "city": "Seattle",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-065",
+      "name": "Deborah Hernandez",
+      "email": "deborah.hernandez@example.com",
+      "phoneNumber": "509-555-0134",
+      "location": {
+        "city": "Spokane",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-066",
+      "name": "Austin Hall",
+      "email": "austin.hall@example.com",
+      "phoneNumber": "253-555-0154",
+      "location": {
+        "city": "Tacoma",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-067",
+      "name": "Melinda Dean",
+      "email": "melinda.dean@example.com",
+      "phoneNumber": "509-555-0113",
+      "location": {
+        "city": "Spokane",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-068",
+      "name": "Tina Smith",
+      "email": "tina.smith@example.com",
+      "phoneNumber": "509-555-0118",
+      "location": {
+        "city": "Spokane",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-069",
+      "name": "Ronald Munoz",
+      "email": "ronald.munoz@example.com",
+      "phoneNumber": "253-555-0197",
+      "location": {
+        "city": "Tacoma",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-070",
+      "name": "Debra Bennett",
+      "email": "debra.bennett@example.com",
+      "phoneNumber": "509-555-0170",
+      "location": {
+        "city": "Spokane",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-071",
+      "name": "Ashley Graves",
+      "email": "ashley.graves@example.com",
+      "phoneNumber": "206-555-0144",
+      "location": {
+        "city": "Seattle",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-072",
+      "name": "William Schroeder",
+      "email": "william.schroeder@example.com",
+      "phoneNumber": "206-555-0126",
+      "location": {
+        "city": "Seattle",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-073",
+      "name": "Amy Peters",
+      "email": "amy.peters@example.com",
+      "phoneNumber": "253-555-0153",
+      "location": {
+        "city": "Tacoma",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-074",
+      "name": "Jacob Russo",
+      "email": "jacob.russo@example.com",
+      "phoneNumber": "206-555-0159",
+      "location": {
+        "city": "Seattle",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-075",
+      "name": "Nicole Lynch",
+      "email": "nicole.lynch@example.com",
+      "phoneNumber": "206-555-0151",
+      "location": {
+        "city": "Seattle",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-076",
+      "name": "Amanda Jackson",
+      "email": "amanda.jackson@example.com",
+      "phoneNumber": "206-555-0150",
+      "location": {
+        "city": "Seattle",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-077",
+      "name": "Derek Welch",
+      "email": "derek.welch@example.com",
+      "phoneNumber": "206-555-0182",
+      "location": {
+        "city": "Seattle",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-078",
+      "name": "Rita Caldwell",
+      "email": "rita.caldwell@example.com",
+      "phoneNumber": "253-555-0129",
+      "location": {
+        "city": "Tacoma",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-079",
+      "name": "Ryan Rivera",
+      "email": "ryan.rivera@example.com",
+      "phoneNumber": "509-555-0123",
+      "location": {
+        "city": "Spokane",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-080",
+      "name": "Keith Hurley",
+      "email": "keith.hurley@example.com",
+      "phoneNumber": "206-555-0194",
+      "location": {
+        "city": "Seattle",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-081",
+      "name": "Carrie Anderson",
+      "email": "carrie.anderson@example.com",
+      "phoneNumber": "206-555-0174",
+      "location": {
+        "city": "Seattle",
+        "region": "WA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-082",
+      "name": "Jenna Warren",
+      "email": "jenna.warren@example.com",
+      "phoneNumber": "206-555-0149",
+      "location": {
+        "city": "Seattle",
+        "region": "WA",
+        "country": "USA"
+      }
+    }
+  ],
+  "applications": [
+    {
+      "ref": "app-001",
+      "candidateRef": "cand-001",
+      "jobRef": "job-01",
+      "source": "Indeed",
+      "createdAt": "2026-12-05",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-12-05"
+        },
+        {
+          "stage": "Phone Screen",
+          "at": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "ref": "app-002",
+      "candidateRef": "cand-002",
+      "jobRef": "job-01",
+      "source": "Indeed",
+      "createdAt": "2026-11-23",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-23"
+        }
+      ]
+    },
+    {
+      "ref": "app-003",
+      "candidateRef": "cand-003",
+      "jobRef": "job-01",
+      "source": "Referral",
+      "createdAt": "2026-11-19",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-19"
+        },
+        {
+          "stage": "Phone Screen",
+          "at": "2026-11-21"
+        }
+      ]
+    },
+    {
+      "ref": "app-004",
+      "candidateRef": "cand-004",
+      "jobRef": "job-01",
+      "source": "Referral",
+      "createdAt": "2026-11-13",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-13"
+        },
+        {
+          "stage": "Phone Screen",
+          "at": "2026-11-19"
+        }
+      ]
+    },
+    {
+      "ref": "app-005",
+      "candidateRef": "cand-005",
+      "jobRef": "job-01",
+      "source": "Company Website",
+      "createdAt": "2026-12-13",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "ref": "app-006",
+      "candidateRef": "cand-006",
+      "jobRef": "job-01",
+      "source": "LinkedIn",
+      "createdAt": "2026-11-18",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-18"
+        }
+      ]
+    },
+    {
+      "ref": "app-007",
+      "candidateRef": "cand-007",
+      "jobRef": "job-01",
+      "source": "Agency",
+      "createdAt": "2026-10-16",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-10-16"
+        },
+        {
+          "stage": "Phone Screen",
+          "at": "2026-10-17"
+        },
+        {
+          "stage": "Hiring Manager Interview",
+          "at": "2026-10-22"
+        }
+      ]
+    },
+    {
+      "ref": "app-008",
+      "candidateRef": "cand-008",
+      "jobRef": "job-01",
+      "source": "LinkedIn",
+      "createdAt": "2026-11-17",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-17"
+        }
+      ]
+    },
+    {
+      "ref": "app-009",
+      "candidateRef": "cand-009",
+      "jobRef": "job-01",
+      "source": "Company Website",
+      "createdAt": "2026-11-18",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-18"
+        },
+        {
+          "stage": "Phone Screen",
+          "at": "2026-11-23"
+        },
+        {
+          "stage": "Hiring Manager Interview",
+          "at": "2026-11-24"
+        },
+        {
+          "stage": "Panel Interview",
+          "at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "ref": "app-010",
+      "candidateRef": "cand-010",
+      "jobRef": "job-01",
+      "source": "Referral",
+      "createdAt": "2026-11-26",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-26"
+        },
+        {
+          "stage": "Phone Screen",
+          "at": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "ref": "app-011",
+      "candidateRef": "cand-011",
+      "jobRef": "job-01",
+      "source": "Company Website",
+      "createdAt": "2026-10-23",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-10-23"
+        },
+        {
+          "stage": "Phone Screen",
+          "at": "2026-10-29"
+        },
+        {
+          "stage": "Hiring Manager Interview",
+          "at": "2026-11-04"
+        },
+        {
+          "stage": "Panel Interview",
+          "at": "2026-11-09"
+        }
+      ]
+    },
+    {
+      "ref": "app-012",
+      "candidateRef": "cand-012",
+      "jobRef": "job-01",
+      "source": "LinkedIn",
+      "createdAt": "2026-10-26",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-10-26"
+        },
+        {
+          "stage": "Phone Screen",
+          "at": "2026-10-28"
+        },
+        {
+          "stage": "Archived",
+          "at": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "ref": "app-013",
+      "candidateRef": "cand-013",
+      "jobRef": "job-01",
+      "source": "LinkedIn",
+      "createdAt": "2026-12-08",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "ref": "app-014",
+      "candidateRef": "cand-014",
+      "jobRef": "job-01",
+      "source": "LinkedIn",
+      "createdAt": "2026-11-11",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-11"
+        }
+      ]
+    },
+    {
+      "ref": "app-015",
+      "candidateRef": "cand-015",
+      "jobRef": "job-01",
+      "source": "Referral",
+      "createdAt": "2026-10-31",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-10-31"
+        },
+        {
+          "stage": "Phone Screen",
+          "at": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "ref": "app-016",
+      "candidateRef": "cand-016",
+      "jobRef": "job-01",
+      "source": "Indeed",
+      "createdAt": "2026-10-26",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-10-26"
+        },
+        {
+          "stage": "Phone Screen",
+          "at": "2026-10-31"
+        },
+        {
+          "stage": "Hiring Manager Interview",
+          "at": "2026-11-02"
+        },
+        {
+          "stage": "Panel Interview",
+          "at": "2026-11-09"
+        }
+      ]
+    },
+    {
+      "ref": "app-017",
+      "candidateRef": "cand-017",
+      "jobRef": "job-01",
+      "source": "Referral",
+      "createdAt": "2026-11-24",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-24"
+        },
+        {
+          "stage": "Phone Screen",
+          "at": "2026-12-01"
+        },
+        {
+          "stage": "Hiring Manager Interview",
+          "at": "2026-12-06"
+        },
+        {
+          "stage": "Archived",
+          "at": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "ref": "app-018",
+      "candidateRef": "cand-018",
+      "jobRef": "job-01",
+      "source": "Indeed",
+      "createdAt": "2026-10-19",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-10-19"
+        }
+      ]
+    },
+    {
+      "ref": "app-019",
+      "candidateRef": "cand-019",
+      "jobRef": "job-02",
+      "source": "Referral",
+      "createdAt": "2026-10-18",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-10-18"
+        }
+      ]
+    },
+    {
+      "ref": "app-020",
+      "candidateRef": "cand-020",
+      "jobRef": "job-02",
+      "source": "LinkedIn",
+      "createdAt": "2026-10-24",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-10-24"
+        }
+      ]
+    },
+    {
+      "ref": "app-021",
+      "candidateRef": "cand-021",
+      "jobRef": "job-02",
+      "source": "Company Website",
+      "createdAt": "2026-11-25",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-25"
+        },
+        {
+          "stage": "Phone Screen",
+          "at": "2026-11-28"
+        },
+        {
+          "stage": "Hiring Manager Interview",
+          "at": "2026-12-04"
+        },
+        {
+          "stage": "Panel Interview",
+          "at": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "ref": "app-022",
+      "candidateRef": "cand-022",
+      "jobRef": "job-02",
+      "source": "Indeed",
+      "createdAt": "2026-10-29",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-10-29"
+        }
+      ]
+    },
+    {
+      "ref": "app-023",
+      "candidateRef": "cand-023",
+      "jobRef": "job-02",
+      "source": "Indeed",
+      "createdAt": "2026-12-12",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "ref": "app-024",
+      "candidateRef": "cand-024",
+      "jobRef": "job-02",
+      "source": "Referral",
+      "createdAt": "2026-11-27",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-27"
+        },
+        {
+          "stage": "Phone Screen",
+          "at": "2026-12-03"
+        },
+        {
+          "stage": "Hiring Manager Interview",
+          "at": "2026-12-07"
+        },
+        {
+          "stage": "Panel Interview",
+          "at": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "ref": "app-025",
+      "candidateRef": "cand-025",
+      "jobRef": "job-02",
+      "source": "Company Website",
+      "createdAt": "2026-11-28",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "ref": "app-026",
+      "candidateRef": "cand-026",
+      "jobRef": "job-02",
+      "source": "LinkedIn",
+      "createdAt": "2026-11-24",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "ref": "app-027",
+      "candidateRef": "cand-027",
+      "jobRef": "job-02",
+      "source": "Agency",
+      "createdAt": "2026-11-16",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-16"
+        }
+      ]
+    },
+    {
+      "ref": "app-028",
+      "candidateRef": "cand-028",
+      "jobRef": "job-02",
+      "source": "Indeed",
+      "createdAt": "2026-11-07",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "ref": "app-029",
+      "candidateRef": "cand-029",
+      "jobRef": "job-02",
+      "source": "Company Website",
+      "createdAt": "2026-11-29",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "ref": "app-030",
+      "candidateRef": "cand-030",
+      "jobRef": "job-02",
+      "source": "Referral",
+      "createdAt": "2026-11-23",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-23"
+        },
+        {
+          "stage": "Phone Screen",
+          "at": "2026-11-28"
+        },
+        {
+          "stage": "Hiring Manager Interview",
+          "at": "2026-12-03"
+        },
+        {
+          "stage": "Panel Interview",
+          "at": "2026-12-05"
+        },
+        {
+          "stage": "Offer",
+          "at": "2026-12-07"
+        },
+        {
+          "stage": "Hired",
+          "at": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "ref": "app-031",
+      "candidateRef": "cand-031",
+      "jobRef": "job-02",
+      "source": "Indeed",
+      "createdAt": "2026-11-27",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-27"
+        },
+        {
+          "stage": "Phone Screen",
+          "at": "2026-11-28"
+        },
+        {
+          "stage": "Hiring Manager Interview",
+          "at": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "ref": "app-032",
+      "candidateRef": "cand-032",
+      "jobRef": "job-02",
+      "source": "Agency",
+      "createdAt": "2026-12-06",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-12-06"
+        },
+        {
+          "stage": "Phone Screen",
+          "at": "2026-12-11"
+        },
+        {
+          "stage": "Hiring Manager Interview",
+          "at": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "ref": "app-033",
+      "candidateRef": "cand-033",
+      "jobRef": "job-02",
+      "source": "LinkedIn",
+      "createdAt": "2026-12-04",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "ref": "app-034",
+      "candidateRef": "cand-034",
+      "jobRef": "job-02",
+      "source": "LinkedIn",
+      "createdAt": "2026-12-07",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "ref": "app-035",
+      "candidateRef": "cand-035",
+      "jobRef": "job-03",
+      "source": "LinkedIn",
+      "createdAt": "2026-10-27",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-10-27"
+        },
+        {
+          "stage": "Phone Screen",
+          "at": "2026-11-03"
+        }
+      ]
+    },
+    {
+      "ref": "app-036",
+      "candidateRef": "cand-036",
+      "jobRef": "job-03",
+      "source": "Indeed",
+      "createdAt": "2026-11-11",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-11"
+        }
+      ]
+    },
+    {
+      "ref": "app-037",
+      "candidateRef": "cand-037",
+      "jobRef": "job-03",
+      "source": "Company Website",
+      "createdAt": "2026-11-19",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-19"
+        },
+        {
+          "stage": "Phone Screen",
+          "at": "2026-11-26"
+        },
+        {
+          "stage": "Hiring Manager Interview",
+          "at": "2026-11-30"
+        },
+        {
+          "stage": "Panel Interview",
+          "at": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "ref": "app-038",
+      "candidateRef": "cand-038",
+      "jobRef": "job-03",
+      "source": "Company Website",
+      "createdAt": "2026-10-30",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-10-30"
+        },
+        {
+          "stage": "Phone Screen",
+          "at": "2026-11-02"
+        },
+        {
+          "stage": "Hiring Manager Interview",
+          "at": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "ref": "app-039",
+      "candidateRef": "cand-039",
+      "jobRef": "job-03",
+      "source": "Company Website",
+      "createdAt": "2026-11-22",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "ref": "app-040",
+      "candidateRef": "cand-040",
+      "jobRef": "job-03",
+      "source": "Indeed",
+      "createdAt": "2026-12-05",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-12-05"
+        },
+        {
+          "stage": "Phone Screen",
+          "at": "2026-12-12"
+        },
+        {
+          "stage": "Hiring Manager Interview",
+          "at": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "ref": "app-041",
+      "candidateRef": "cand-041",
+      "jobRef": "job-03",
+      "source": "Indeed",
+      "createdAt": "2026-11-26",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "ref": "app-042",
+      "candidateRef": "cand-042",
+      "jobRef": "job-03",
+      "source": "Nursing Job Board",
+      "createdAt": "2026-11-27",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "ref": "app-043",
+      "candidateRef": "cand-043",
+      "jobRef": "job-03",
+      "source": "Indeed",
+      "createdAt": "2026-10-26",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "ref": "app-044",
+      "candidateRef": "cand-044",
+      "jobRef": "job-03",
+      "source": "Agency",
+      "createdAt": "2026-11-30",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "ref": "app-045",
+      "candidateRef": "cand-045",
+      "jobRef": "job-04",
+      "source": "Nursing Job Board",
+      "createdAt": "2026-10-21",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-10-21"
+        },
+        {
+          "stage": "Phone Screen",
+          "at": "2026-10-25"
+        },
+        {
+          "stage": "Hiring Manager Interview",
+          "at": "2026-10-28"
+        },
+        {
+          "stage": "Archived",
+          "at": "2026-10-29"
+        }
+      ]
+    },
+    {
+      "ref": "app-046",
+      "candidateRef": "cand-046",
+      "jobRef": "job-04",
+      "source": "Indeed",
+      "createdAt": "2026-11-20",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "ref": "app-047",
+      "candidateRef": "cand-047",
+      "jobRef": "job-04",
+      "source": "Company Website",
+      "createdAt": "2026-12-04",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-12-04"
+        },
+        {
+          "stage": "Phone Screen",
+          "at": "2026-12-07"
+        },
+        {
+          "stage": "Hiring Manager Interview",
+          "at": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "ref": "app-048",
+      "candidateRef": "cand-048",
+      "jobRef": "job-04",
+      "source": "Company Website",
+      "createdAt": "2026-10-27",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-10-27"
+        }
+      ]
+    },
+    {
+      "ref": "app-049",
+      "candidateRef": "cand-049",
+      "jobRef": "job-04",
+      "source": "LinkedIn",
+      "createdAt": "2026-11-24",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-24"
+        },
+        {
+          "stage": "Phone Screen",
+          "at": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "ref": "app-050",
+      "candidateRef": "cand-050",
+      "jobRef": "job-04",
+      "source": "Company Website",
+      "createdAt": "2026-10-23",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-10-23"
+        }
+      ]
+    },
+    {
+      "ref": "app-051",
+      "candidateRef": "cand-051",
+      "jobRef": "job-04",
+      "source": "Nursing Job Board",
+      "createdAt": "2026-12-08",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "ref": "app-052",
+      "candidateRef": "cand-052",
+      "jobRef": "job-04",
+      "source": "Indeed",
+      "createdAt": "2026-11-30",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "ref": "app-053",
+      "candidateRef": "cand-053",
+      "jobRef": "job-04",
+      "source": "LinkedIn",
+      "createdAt": "2026-11-04",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "ref": "app-054",
+      "candidateRef": "cand-054",
+      "jobRef": "job-04",
+      "source": "Agency",
+      "createdAt": "2026-12-08",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "ref": "app-055",
+      "candidateRef": "cand-055",
+      "jobRef": "job-04",
+      "source": "Nursing Job Board",
+      "createdAt": "2026-10-16",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-10-16"
+        },
+        {
+          "stage": "Phone Screen",
+          "at": "2026-10-21"
+        }
+      ]
+    },
+    {
+      "ref": "app-056",
+      "candidateRef": "cand-056",
+      "jobRef": "job-04",
+      "source": "Referral",
+      "createdAt": "2026-12-07",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-12-07"
+        },
+        {
+          "stage": "Phone Screen",
+          "at": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "ref": "app-057",
+      "candidateRef": "cand-057",
+      "jobRef": "job-04",
+      "source": "LinkedIn",
+      "createdAt": "2026-12-06",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-12-06"
+        },
+        {
+          "stage": "Phone Screen",
+          "at": "2026-12-07"
+        },
+        {
+          "stage": "Hiring Manager Interview",
+          "at": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "ref": "app-058",
+      "candidateRef": "cand-058",
+      "jobRef": "job-04",
+      "source": "Nursing Job Board",
+      "createdAt": "2026-12-06",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "ref": "app-059",
+      "candidateRef": "cand-059",
+      "jobRef": "job-05",
+      "source": "Company Website",
+      "createdAt": "2026-10-16",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-10-16"
+        }
+      ]
+    },
+    {
+      "ref": "app-060",
+      "candidateRef": "cand-060",
+      "jobRef": "job-05",
+      "source": "LinkedIn",
+      "createdAt": "2026-11-29",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "ref": "app-061",
+      "candidateRef": "cand-061",
+      "jobRef": "job-05",
+      "source": "Indeed",
+      "createdAt": "2026-11-03",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-03"
+        }
+      ]
+    },
+    {
+      "ref": "app-062",
+      "candidateRef": "cand-062",
+      "jobRef": "job-05",
+      "source": "Referral",
+      "createdAt": "2026-11-27",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "ref": "app-063",
+      "candidateRef": "cand-063",
+      "jobRef": "job-05",
+      "source": "Indeed",
+      "createdAt": "2026-11-24",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-24"
+        },
+        {
+          "stage": "Phone Screen",
+          "at": "2026-11-26"
+        },
+        {
+          "stage": "Archived",
+          "at": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "ref": "app-064",
+      "candidateRef": "cand-064",
+      "jobRef": "job-05",
+      "source": "Company Website",
+      "createdAt": "2026-11-16",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-16"
+        },
+        {
+          "stage": "Phone Screen",
+          "at": "2026-11-21"
+        }
+      ]
+    },
+    {
+      "ref": "app-065",
+      "candidateRef": "cand-065",
+      "jobRef": "job-05",
+      "source": "Indeed",
+      "createdAt": "2026-11-16",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-16"
+        },
+        {
+          "stage": "Phone Screen",
+          "at": "2026-11-22"
+        },
+        {
+          "stage": "Hiring Manager Interview",
+          "at": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "ref": "app-066",
+      "candidateRef": "cand-066",
+      "jobRef": "job-05",
+      "source": "Company Website",
+      "createdAt": "2026-11-15",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-15"
+        },
+        {
+          "stage": "Phone Screen",
+          "at": "2026-11-20"
+        },
+        {
+          "stage": "Hiring Manager Interview",
+          "at": "2026-11-21"
+        },
+        {
+          "stage": "Panel Interview",
+          "at": "2026-11-27"
+        },
+        {
+          "stage": "Archived",
+          "at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "ref": "app-067",
+      "candidateRef": "cand-067",
+      "jobRef": "job-05",
+      "source": "Company Website",
+      "createdAt": "2026-11-29",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-29"
+        },
+        {
+          "stage": "Phone Screen",
+          "at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "ref": "app-068",
+      "candidateRef": "cand-068",
+      "jobRef": "job-05",
+      "source": "Company Website",
+      "createdAt": "2026-11-10",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-10"
+        },
+        {
+          "stage": "Phone Screen",
+          "at": "2026-11-13"
+        }
+      ]
+    },
+    {
+      "ref": "app-069",
+      "candidateRef": "cand-069",
+      "jobRef": "job-05",
+      "source": "Company Website",
+      "createdAt": "2026-11-26",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-26"
+        },
+        {
+          "stage": "Phone Screen",
+          "at": "2026-12-01"
+        },
+        {
+          "stage": "Hiring Manager Interview",
+          "at": "2026-12-08"
+        },
+        {
+          "stage": "Archived",
+          "at": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "ref": "app-070",
+      "candidateRef": "cand-070",
+      "jobRef": "job-05",
+      "source": "Company Website",
+      "createdAt": "2026-10-19",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-10-19"
+        }
+      ]
+    },
+    {
+      "ref": "app-071",
+      "candidateRef": "cand-071",
+      "jobRef": "job-06",
+      "source": "Referral",
+      "createdAt": "2026-10-18",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-10-18"
+        }
+      ]
+    },
+    {
+      "ref": "app-072",
+      "candidateRef": "cand-072",
+      "jobRef": "job-06",
+      "source": "Indeed",
+      "createdAt": "2026-11-18",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-18"
+        },
+        {
+          "stage": "Phone Screen",
+          "at": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "ref": "app-073",
+      "candidateRef": "cand-073",
+      "jobRef": "job-06",
+      "source": "Company Website",
+      "createdAt": "2026-10-22",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-10-22"
+        },
+        {
+          "stage": "Phone Screen",
+          "at": "2026-10-26"
+        },
+        {
+          "stage": "Hiring Manager Interview",
+          "at": "2026-10-31"
+        }
+      ]
+    },
+    {
+      "ref": "app-074",
+      "candidateRef": "cand-074",
+      "jobRef": "job-06",
+      "source": "Indeed",
+      "createdAt": "2026-12-08",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "ref": "app-075",
+      "candidateRef": "cand-075",
+      "jobRef": "job-06",
+      "source": "LinkedIn",
+      "createdAt": "2026-11-18",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-18"
+        },
+        {
+          "stage": "Phone Screen",
+          "at": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "ref": "app-076",
+      "candidateRef": "cand-076",
+      "jobRef": "job-06",
+      "source": "Referral",
+      "createdAt": "2026-11-30",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "ref": "app-077",
+      "candidateRef": "cand-077",
+      "jobRef": "job-06",
+      "source": "Company Website",
+      "createdAt": "2026-11-22",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "ref": "app-078",
+      "candidateRef": "cand-078",
+      "jobRef": "job-06",
+      "source": "Company Website",
+      "createdAt": "2026-11-28",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "ref": "app-079",
+      "candidateRef": "cand-079",
+      "jobRef": "job-06",
+      "source": "Indeed",
+      "createdAt": "2026-11-21",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-21"
+        }
+      ]
+    },
+    {
+      "ref": "app-080",
+      "candidateRef": "cand-080",
+      "jobRef": "job-06",
+      "source": "Indeed",
+      "createdAt": "2026-10-19",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-10-19"
+        },
+        {
+          "stage": "Phone Screen",
+          "at": "2026-10-20"
+        },
+        {
+          "stage": "Hiring Manager Interview",
+          "at": "2026-10-27"
+        }
+      ]
+    },
+    {
+      "ref": "app-081",
+      "candidateRef": "cand-081",
+      "jobRef": "job-06",
+      "source": "Indeed",
+      "createdAt": "2026-11-23",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-23"
+        },
+        {
+          "stage": "Phone Screen",
+          "at": "2026-11-26"
+        },
+        {
+          "stage": "Hiring Manager Interview",
+          "at": "2026-11-29"
+        },
+        {
+          "stage": "Panel Interview",
+          "at": "2026-12-06"
+        },
+        {
+          "stage": "Offer",
+          "at": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "ref": "app-082",
+      "candidateRef": "cand-082",
+      "jobRef": "job-06",
+      "source": "Referral",
+      "createdAt": "2026-11-29",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-29"
+        },
+        {
+          "stage": "Phone Screen",
+          "at": "2026-12-03"
+        },
+        {
+          "stage": "Hiring Manager Interview",
+          "at": "2026-12-06"
+        },
+        {
+          "stage": "Archived",
+          "at": "2026-12-13"
+        }
+      ]
+    }
+  ]
+}

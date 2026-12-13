@@ -1,0 +1,2393 @@
+{
+  "profile": "fintech",
+  "seed": 42,
+  "generatedAt": "2026-12-13",
+  "jobs": [
+    {
+      "ref": "job-01",
+      "title": "Senior Backend Engineer, Payments",
+      "team": "Engineering",
+      "location": "San Francisco, CA",
+      "employmentType": "FullTime"
+    },
+    {
+      "ref": "job-02",
+      "title": "Product Manager, Lending",
+      "team": "Product",
+      "location": "New York, NY",
+      "employmentType": "FullTime"
+    },
+    {
+      "ref": "job-03",
+      "title": "Compliance Analyst (BSA/AML)",
+      "team": "Risk & Compliance",
+      "location": "New York, NY",
+      "employmentType": "FullTime"
+    },
+    {
+      "ref": "job-04",
+      "title": "Account Executive, Mid-Market",
+      "team": "Sales",
+      "location": "Austin, TX",
+      "employmentType": "FullTime"
+    },
+    {
+      "ref": "job-05",
+      "title": "Data Analyst",
+      "team": "Data",
+      "location": "Austin, TX",
+      "employmentType": "FullTime"
+    },
+    {
+      "ref": "job-06",
+      "title": "Security Engineer (Contract)",
+      "team": "Engineering",
+      "location": "San Francisco, CA",
+      "employmentType": "Contract"
+    }
+  ],
+  "candidates": [
+    {
+      "ref": "cand-001",
+      "name": "Joshua Miles",
+      "email": "joshua.miles@example.com",
+      "phoneNumber": "415-555-0189",
+      "location": {
+        "city": "San Francisco",
+        "region": "CA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-002",
+      "name": "Michael Gonzalez",
+      "email": "michael.gonzalez@example.com",
+      "phoneNumber": "212-555-0163",
+      "location": {
+        "city": "New York",
+        "region": "NY",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-003",
+      "name": "Mark Washington",
+      "email": "mark.washington@example.com",
+      "phoneNumber": "415-555-0112",
+      "location": {
+        "city": "San Francisco",
+        "region": "CA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-004",
+      "name": "Karen Robinson",
+      "email": "karen.robinson@example.com",
+      "phoneNumber": "415-555-0108",
+      "location": {
+        "city": "San Francisco",
+        "region": "CA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-005",
+      "name": "Benjamin Maddox",
+      "email": "benjamin.maddox@example.com",
+      "phoneNumber": "415-555-0184",
+      "location": {
+        "city": "San Francisco",
+        "region": "CA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-006",
+      "name": "Shelley Foster",
+      "email": "shelley.foster@example.com",
+      "phoneNumber": "415-555-0103",
+      "location": {
+        "city": "San Francisco",
+        "region": "CA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-007",
+      "name": "Jill Moyer",
+      "email": "jill.moyer@example.com",
+      "phoneNumber": "415-555-0107",
+      "location": {
+        "city": "San Francisco",
+        "region": "CA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-008",
+      "name": "Amanda Wong",
+      "email": "amanda.wong@example.com",
+      "phoneNumber": "415-555-0178",
+      "location": {
+        "city": "San Francisco",
+        "region": "CA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-009",
+      "name": "Drew Garcia",
+      "email": "drew.garcia@example.com",
+      "phoneNumber": "415-555-0178",
+      "location": {
+        "city": "San Francisco",
+        "region": "CA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-010",
+      "name": "Adam Roth",
+      "email": "adam.roth@example.com",
+      "phoneNumber": "415-555-0164",
+      "location": {
+        "city": "San Francisco",
+        "region": "CA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-011",
+      "name": "Ashley Moore",
+      "email": "ashley.moore@example.com",
+      "phoneNumber": "415-555-0162",
+      "location": {
+        "city": "San Francisco",
+        "region": "CA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-012",
+      "name": "Richard Hartman",
+      "email": "richard.hartman@example.com",
+      "phoneNumber": "512-555-0165",
+      "location": {
+        "city": "Austin",
+        "region": "TX",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-013",
+      "name": "Robin Brooks",
+      "email": "robin.brooks@example.com",
+      "phoneNumber": "415-555-0163",
+      "location": {
+        "city": "San Francisco",
+        "region": "CA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-014",
+      "name": "Jonathan Bolton",
+      "email": "jonathan.bolton@example.com",
+      "phoneNumber": "212-555-0148",
+      "location": {
+        "city": "New York",
+        "region": "NY",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-015",
+      "name": "James Ramos",
+      "email": "james.ramos@example.com",
+      "phoneNumber": "415-555-0143",
+      "location": {
+        "city": "San Francisco",
+        "region": "CA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-016",
+      "name": "Craig French",
+      "email": "craig.french@example.com",
+      "phoneNumber": "415-555-0128",
+      "location": {
+        "city": "San Francisco",
+        "region": "CA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-017",
+      "name": "Laura Gray",
+      "email": "laura.gray@example.com",
+      "phoneNumber": "415-555-0130",
+      "location": {
+        "city": "San Francisco",
+        "region": "CA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-018",
+      "name": "Donna Johnson",
+      "email": "donna.johnson@example.com",
+      "phoneNumber": "512-555-0162",
+      "location": {
+        "city": "Austin",
+        "region": "TX",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-019",
+      "name": "Mary Johnson",
+      "email": "mary.johnson@example.com",
+      "phoneNumber": "415-555-0197",
+      "location": {
+        "city": "San Francisco",
+        "region": "CA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-020",
+      "name": "Crystal King",
+      "email": "crystal.king@example.com",
+      "phoneNumber": "415-555-0185",
+      "location": {
+        "city": "San Francisco",
+        "region": "CA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-021",
+      "name": "Anthony Davis",
+      "email": "anthony.davis@example.com",
+      "phoneNumber": "212-555-0134",
+      "location": {
+        "city": "New York",
+        "region": "NY",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-022",
+      "name": "Kelly Reyes",
+      "email": "kelly.reyes@example.com",
+      "phoneNumber": "212-555-0154",
+      "location": {
+        "city": "New York",
+        "region": "NY",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-023",
+      "name": "Stephanie Cook",
+      "email": "stephanie.cook@example.com",
+      "phoneNumber": "212-555-0195",
+      "location": {
+        "city": "New York",
+        "region": "NY",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-024",
+      "name": "Kristine Jackson",
+      "email": "kristine.jackson@example.com",
+      "phoneNumber": "212-555-0173",
+      "location": {
+        "city": "New York",
+        "region": "NY",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-025",
+      "name": "Tara Lee",
+      "email": "tara.lee@example.com",
+      "phoneNumber": "512-555-0197",
+      "location": {
+        "city": "Austin",
+        "region": "TX",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-026",
+      "name": "Bridget Fischer",
+      "email": "bridget.fischer@example.com",
+      "phoneNumber": "212-555-0167",
+      "location": {
+        "city": "New York",
+        "region": "NY",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-027",
+      "name": "Jennifer Morales",
+      "email": "jennifer.morales@example.com",
+      "phoneNumber": "212-555-0179",
+      "location": {
+        "city": "New York",
+        "region": "NY",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-028",
+      "name": "Angela Tran",
+      "email": "angela.tran@example.com",
+      "phoneNumber": "212-555-0136",
+      "location": {
+        "city": "New York",
+        "region": "NY",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-029",
+      "name": "Justin Brady",
+      "email": "justin.brady@example.com",
+      "phoneNumber": "212-555-0133",
+      "location": {
+        "city": "New York",
+        "region": "NY",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-030",
+      "name": "Jenny Nelson",
+      "email": "jenny.nelson@example.com",
+      "phoneNumber": "212-555-0195",
+      "location": {
+        "city": "New York",
+        "region": "NY",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-031",
+      "name": "Jennifer Lee",
+      "email": "jennifer.lee@example.com",
+      "phoneNumber": "212-555-0196",
+      "location": {
+        "city": "New York",
+        "region": "NY",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-032",
+      "name": "Michael Johnson",
+      "email": "michael.johnson@example.com",
+      "phoneNumber": "512-555-0172",
+      "location": {
+        "city": "Austin",
+        "region": "TX",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-033",
+      "name": "Erin Johnson",
+      "email": "erin.johnson@example.com",
+      "phoneNumber": "512-555-0155",
+      "location": {
+        "city": "Austin",
+        "region": "TX",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-034",
+      "name": "Mary Johnson",
+      "email": "mary.johnson2@example.com",
+      "phoneNumber": "212-555-0103",
+      "location": {
+        "city": "New York",
+        "region": "NY",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-035",
+      "name": "William Hoffman",
+      "email": "william.hoffman@example.com",
+      "phoneNumber": "212-555-0164",
+      "location": {
+        "city": "New York",
+        "region": "NY",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-036",
+      "name": "Anthony Harding",
+      "email": "anthony.harding@example.com",
+      "phoneNumber": "512-555-0188",
+      "location": {
+        "city": "Austin",
+        "region": "TX",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-037",
+      "name": "Dylan Herrera",
+      "email": "dylan.herrera@example.com",
+      "phoneNumber": "212-555-0135",
+      "location": {
+        "city": "New York",
+        "region": "NY",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-038",
+      "name": "James Bailey",
+      "email": "james.bailey@example.com",
+      "phoneNumber": "415-555-0176",
+      "location": {
+        "city": "San Francisco",
+        "region": "CA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-039",
+      "name": "Joseph Moore",
+      "email": "joseph.moore@example.com",
+      "phoneNumber": "415-555-0130",
+      "location": {
+        "city": "San Francisco",
+        "region": "CA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-040",
+      "name": "Rita Yates",
+      "email": "rita.yates@example.com",
+      "phoneNumber": "512-555-0160",
+      "location": {
+        "city": "Austin",
+        "region": "TX",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-041",
+      "name": "Steven Mckinney",
+      "email": "steven.mckinney@example.com",
+      "phoneNumber": "212-555-0145",
+      "location": {
+        "city": "New York",
+        "region": "NY",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-042",
+      "name": "Carrie Daniels",
+      "email": "carrie.daniels@example.com",
+      "phoneNumber": "212-555-0144",
+      "location": {
+        "city": "New York",
+        "region": "NY",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-043",
+      "name": "Jose Johnson",
+      "email": "jose.johnson@example.com",
+      "phoneNumber": "212-555-0147",
+      "location": {
+        "city": "New York",
+        "region": "NY",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-044",
+      "name": "Anne Porter",
+      "email": "anne.porter@example.com",
+      "phoneNumber": "212-555-0135",
+      "location": {
+        "city": "New York",
+        "region": "NY",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-045",
+      "name": "Cynthia Lawrence",
+      "email": "cynthia.lawrence@example.com",
+      "phoneNumber": "212-555-0112",
+      "location": {
+        "city": "New York",
+        "region": "NY",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-046",
+      "name": "Nicholas Bright",
+      "email": "nicholas.bright@example.com",
+      "phoneNumber": "212-555-0169",
+      "location": {
+        "city": "New York",
+        "region": "NY",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-047",
+      "name": "Patrick Gibson",
+      "email": "patrick.gibson@example.com",
+      "phoneNumber": "212-555-0127",
+      "location": {
+        "city": "New York",
+        "region": "NY",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-048",
+      "name": "Catherine Salinas",
+      "email": "catherine.salinas@example.com",
+      "phoneNumber": "512-555-0155",
+      "location": {
+        "city": "Austin",
+        "region": "TX",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-049",
+      "name": "Dustin Cooper",
+      "email": "dustin.cooper@example.com",
+      "phoneNumber": "512-555-0193",
+      "location": {
+        "city": "Austin",
+        "region": "TX",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-050",
+      "name": "Roger Walters",
+      "email": "roger.walters@example.com",
+      "phoneNumber": "512-555-0152",
+      "location": {
+        "city": "Austin",
+        "region": "TX",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-051",
+      "name": "Brittany Robinson",
+      "email": "brittany.robinson@example.com",
+      "phoneNumber": "512-555-0188",
+      "location": {
+        "city": "Austin",
+        "region": "TX",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-052",
+      "name": "Steven Hartman",
+      "email": "steven.hartman@example.com",
+      "phoneNumber": "512-555-0195",
+      "location": {
+        "city": "Austin",
+        "region": "TX",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-053",
+      "name": "Kyle Pittman",
+      "email": "kyle.pittman@example.com",
+      "phoneNumber": "415-555-0169",
+      "location": {
+        "city": "San Francisco",
+        "region": "CA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-054",
+      "name": "Melinda Wood",
+      "email": "melinda.wood@example.com",
+      "phoneNumber": "415-555-0163",
+      "location": {
+        "city": "San Francisco",
+        "region": "CA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-055",
+      "name": "John Mann",
+      "email": "john.mann@example.com",
+      "phoneNumber": "512-555-0155",
+      "location": {
+        "city": "Austin",
+        "region": "TX",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-056",
+      "name": "Travis Garcia",
+      "email": "travis.garcia@example.com",
+      "phoneNumber": "512-555-0186",
+      "location": {
+        "city": "Austin",
+        "region": "TX",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-057",
+      "name": "Bradley Flynn",
+      "email": "bradley.flynn@example.com",
+      "phoneNumber": "512-555-0118",
+      "location": {
+        "city": "Austin",
+        "region": "TX",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-058",
+      "name": "Barbara King",
+      "email": "barbara.king@example.com",
+      "phoneNumber": "512-555-0144",
+      "location": {
+        "city": "Austin",
+        "region": "TX",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-059",
+      "name": "Patricia Rowe",
+      "email": "patricia.rowe@example.com",
+      "phoneNumber": "415-555-0143",
+      "location": {
+        "city": "San Francisco",
+        "region": "CA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-060",
+      "name": "Kayla Barajas",
+      "email": "kayla.barajas@example.com",
+      "phoneNumber": "512-555-0103",
+      "location": {
+        "city": "Austin",
+        "region": "TX",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-061",
+      "name": "Devin Brown",
+      "email": "devin.brown@example.com",
+      "phoneNumber": "512-555-0154",
+      "location": {
+        "city": "Austin",
+        "region": "TX",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-062",
+      "name": "Monica Harris",
+      "email": "monica.harris@example.com",
+      "phoneNumber": "512-555-0103",
+      "location": {
+        "city": "Austin",
+        "region": "TX",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-063",
+      "name": "John Hubbard",
+      "email": "john.hubbard@example.com",
+      "phoneNumber": "415-555-0120",
+      "location": {
+        "city": "San Francisco",
+        "region": "CA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-064",
+      "name": "Kristin James",
+      "email": "kristin.james@example.com",
+      "phoneNumber": "512-555-0103",
+      "location": {
+        "city": "Austin",
+        "region": "TX",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-065",
+      "name": "Justin Evans",
+      "email": "justin.evans@example.com",
+      "phoneNumber": "512-555-0134",
+      "location": {
+        "city": "Austin",
+        "region": "TX",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-066",
+      "name": "James Schmidt",
+      "email": "james.schmidt@example.com",
+      "phoneNumber": "512-555-0123",
+      "location": {
+        "city": "Austin",
+        "region": "TX",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-067",
+      "name": "Richard Hernandez",
+      "email": "richard.hernandez@example.com",
+      "phoneNumber": "512-555-0149",
+      "location": {
+        "city": "Austin",
+        "region": "TX",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-068",
+      "name": "Alicia Bryan",
+      "email": "alicia.bryan@example.com",
+      "phoneNumber": "512-555-0161",
+      "location": {
+        "city": "Austin",
+        "region": "TX",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-069",
+      "name": "Anna Carter",
+      "email": "anna.carter@example.com",
+      "phoneNumber": "415-555-0128",
+      "location": {
+        "city": "San Francisco",
+        "region": "CA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-070",
+      "name": "Jennifer Torres",
+      "email": "jennifer.torres@example.com",
+      "phoneNumber": "512-555-0103",
+      "location": {
+        "city": "Austin",
+        "region": "TX",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-071",
+      "name": "Robert Coleman",
+      "email": "robert.coleman@example.com",
+      "phoneNumber": "512-555-0119",
+      "location": {
+        "city": "Austin",
+        "region": "TX",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-072",
+      "name": "Jared Galloway",
+      "email": "jared.galloway@example.com",
+      "phoneNumber": "415-555-0174",
+      "location": {
+        "city": "San Francisco",
+        "region": "CA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-073",
+      "name": "John Campbell",
+      "email": "john.campbell@example.com",
+      "phoneNumber": "415-555-0121",
+      "location": {
+        "city": "San Francisco",
+        "region": "CA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-074",
+      "name": "Sarah Johnson",
+      "email": "sarah.johnson@example.com",
+      "phoneNumber": "415-555-0142",
+      "location": {
+        "city": "San Francisco",
+        "region": "CA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-075",
+      "name": "Walter Edwards",
+      "email": "walter.edwards@example.com",
+      "phoneNumber": "415-555-0166",
+      "location": {
+        "city": "San Francisco",
+        "region": "CA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-076",
+      "name": "Dennis Montgomery",
+      "email": "dennis.montgomery@example.com",
+      "phoneNumber": "415-555-0141",
+      "location": {
+        "city": "San Francisco",
+        "region": "CA",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-077",
+      "name": "Timothy Chandler",
+      "email": "timothy.chandler@example.com",
+      "phoneNumber": "212-555-0141",
+      "location": {
+        "city": "New York",
+        "region": "NY",
+        "country": "USA"
+      }
+    },
+    {
+      "ref": "cand-078",
+      "name": "Daryl Mckee",
+      "email": "daryl.mckee@example.com",
+      "phoneNumber": "415-555-0189",
+      "location": {
+        "city": "San Francisco",
+        "region": "CA",
+        "country": "USA"
+      }
+    }
+  ],
+  "applications": [
+    {
+      "ref": "app-001",
+      "candidateRef": "cand-001",
+      "jobRef": "job-01",
+      "source": "Wellfound",
+      "createdAt": "2026-11-12",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-12"
+        },
+        {
+          "stage": "Recruiter Screen",
+          "at": "2026-11-15"
+        },
+        {
+          "stage": "Technical Interview",
+          "at": "2026-11-19"
+        },
+        {
+          "stage": "Archived",
+          "at": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "ref": "app-002",
+      "candidateRef": "cand-002",
+      "jobRef": "job-01",
+      "source": "Company Website",
+      "createdAt": "2026-11-19",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-19"
+        },
+        {
+          "stage": "Recruiter Screen",
+          "at": "2026-11-21"
+        },
+        {
+          "stage": "Technical Interview",
+          "at": "2026-11-23"
+        },
+        {
+          "stage": "Onsite",
+          "at": "2026-11-27"
+        },
+        {
+          "stage": "Archived",
+          "at": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "ref": "app-003",
+      "candidateRef": "cand-003",
+      "jobRef": "job-01",
+      "source": "Wellfound",
+      "createdAt": "2026-12-03",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-12-03"
+        },
+        {
+          "stage": "Recruiter Screen",
+          "at": "2026-12-09"
+        },
+        {
+          "stage": "Archived",
+          "at": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "ref": "app-004",
+      "candidateRef": "cand-004",
+      "jobRef": "job-01",
+      "source": "Agency",
+      "createdAt": "2026-12-01",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-12-01"
+        },
+        {
+          "stage": "Recruiter Screen",
+          "at": "2026-12-05"
+        },
+        {
+          "stage": "Technical Interview",
+          "at": "2026-12-09"
+        },
+        {
+          "stage": "Archived",
+          "at": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "ref": "app-005",
+      "candidateRef": "cand-005",
+      "jobRef": "job-01",
+      "source": "Company Website",
+      "createdAt": "2026-11-02",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-02"
+        },
+        {
+          "stage": "Recruiter Screen",
+          "at": "2026-11-07"
+        },
+        {
+          "stage": "Technical Interview",
+          "at": "2026-11-10"
+        },
+        {
+          "stage": "Onsite",
+          "at": "2026-11-12"
+        },
+        {
+          "stage": "Offer",
+          "at": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "ref": "app-006",
+      "candidateRef": "cand-006",
+      "jobRef": "job-01",
+      "source": "LinkedIn",
+      "createdAt": "2026-11-18",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-18"
+        },
+        {
+          "stage": "Recruiter Screen",
+          "at": "2026-11-24"
+        },
+        {
+          "stage": "Technical Interview",
+          "at": "2026-11-28"
+        },
+        {
+          "stage": "Onsite",
+          "at": "2026-12-03"
+        },
+        {
+          "stage": "Offer",
+          "at": "2026-12-07"
+        },
+        {
+          "stage": "Hired",
+          "at": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "ref": "app-007",
+      "candidateRef": "cand-007",
+      "jobRef": "job-01",
+      "source": "LinkedIn",
+      "createdAt": "2026-11-08",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-08"
+        },
+        {
+          "stage": "Recruiter Screen",
+          "at": "2026-11-12"
+        },
+        {
+          "stage": "Technical Interview",
+          "at": "2026-11-17"
+        }
+      ]
+    },
+    {
+      "ref": "app-008",
+      "candidateRef": "cand-008",
+      "jobRef": "job-01",
+      "source": "LinkedIn",
+      "createdAt": "2026-12-01",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-12-01"
+        },
+        {
+          "stage": "Recruiter Screen",
+          "at": "2026-12-05"
+        },
+        {
+          "stage": "Technical Interview",
+          "at": "2026-12-09"
+        },
+        {
+          "stage": "Onsite",
+          "at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "ref": "app-009",
+      "candidateRef": "cand-009",
+      "jobRef": "job-01",
+      "source": "Wellfound",
+      "createdAt": "2026-12-06",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-12-06"
+        },
+        {
+          "stage": "Recruiter Screen",
+          "at": "2026-12-08"
+        },
+        {
+          "stage": "Technical Interview",
+          "at": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "ref": "app-010",
+      "candidateRef": "cand-010",
+      "jobRef": "job-01",
+      "source": "Agency",
+      "createdAt": "2026-12-04",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "ref": "app-011",
+      "candidateRef": "cand-011",
+      "jobRef": "job-01",
+      "source": "Hacker News",
+      "createdAt": "2026-11-26",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "ref": "app-012",
+      "candidateRef": "cand-012",
+      "jobRef": "job-01",
+      "source": "LinkedIn",
+      "createdAt": "2026-10-29",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-10-29"
+        },
+        {
+          "stage": "Recruiter Screen",
+          "at": "2026-11-04"
+        },
+        {
+          "stage": "Technical Interview",
+          "at": "2026-11-10"
+        },
+        {
+          "stage": "Onsite",
+          "at": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "ref": "app-013",
+      "candidateRef": "cand-013",
+      "jobRef": "job-01",
+      "source": "Agency",
+      "createdAt": "2026-11-06",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-06"
+        },
+        {
+          "stage": "Recruiter Screen",
+          "at": "2026-11-09"
+        }
+      ]
+    },
+    {
+      "ref": "app-014",
+      "candidateRef": "cand-014",
+      "jobRef": "job-01",
+      "source": "Wellfound",
+      "createdAt": "2026-12-04",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-12-04"
+        },
+        {
+          "stage": "Recruiter Screen",
+          "at": "2026-12-07"
+        },
+        {
+          "stage": "Technical Interview",
+          "at": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "ref": "app-015",
+      "candidateRef": "cand-015",
+      "jobRef": "job-01",
+      "source": "Company Website",
+      "createdAt": "2026-11-24",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "ref": "app-016",
+      "candidateRef": "cand-016",
+      "jobRef": "job-01",
+      "source": "Wellfound",
+      "createdAt": "2026-11-20",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-20"
+        },
+        {
+          "stage": "Recruiter Screen",
+          "at": "2026-11-23"
+        },
+        {
+          "stage": "Technical Interview",
+          "at": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "ref": "app-017",
+      "candidateRef": "cand-017",
+      "jobRef": "job-01",
+      "source": "Referral",
+      "createdAt": "2026-12-01",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-12-01"
+        },
+        {
+          "stage": "Recruiter Screen",
+          "at": "2026-12-06"
+        },
+        {
+          "stage": "Technical Interview",
+          "at": "2026-12-11"
+        },
+        {
+          "stage": "Onsite",
+          "at": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "ref": "app-018",
+      "candidateRef": "cand-018",
+      "jobRef": "job-01",
+      "source": "LinkedIn",
+      "createdAt": "2026-12-02",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-12-02"
+        },
+        {
+          "stage": "Recruiter Screen",
+          "at": "2026-12-05"
+        },
+        {
+          "stage": "Technical Interview",
+          "at": "2026-12-07"
+        },
+        {
+          "stage": "Archived",
+          "at": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "ref": "app-019",
+      "candidateRef": "cand-019",
+      "jobRef": "job-01",
+      "source": "LinkedIn",
+      "createdAt": "2026-11-25",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-25"
+        },
+        {
+          "stage": "Recruiter Screen",
+          "at": "2026-11-30"
+        },
+        {
+          "stage": "Archived",
+          "at": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "ref": "app-020",
+      "candidateRef": "cand-020",
+      "jobRef": "job-01",
+      "source": "LinkedIn",
+      "createdAt": "2026-12-04",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-12-04"
+        },
+        {
+          "stage": "Recruiter Screen",
+          "at": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "ref": "app-021",
+      "candidateRef": "cand-021",
+      "jobRef": "job-02",
+      "source": "LinkedIn",
+      "createdAt": "2026-11-04",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-04"
+        },
+        {
+          "stage": "Recruiter Screen",
+          "at": "2026-11-08"
+        }
+      ]
+    },
+    {
+      "ref": "app-022",
+      "candidateRef": "cand-022",
+      "jobRef": "job-02",
+      "source": "LinkedIn",
+      "createdAt": "2026-11-08",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-08"
+        },
+        {
+          "stage": "Recruiter Screen",
+          "at": "2026-11-10"
+        }
+      ]
+    },
+    {
+      "ref": "app-023",
+      "candidateRef": "cand-023",
+      "jobRef": "job-02",
+      "source": "LinkedIn",
+      "createdAt": "2026-11-11",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-11"
+        }
+      ]
+    },
+    {
+      "ref": "app-024",
+      "candidateRef": "cand-024",
+      "jobRef": "job-02",
+      "source": "LinkedIn",
+      "createdAt": "2026-11-25",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-25"
+        },
+        {
+          "stage": "Recruiter Screen",
+          "at": "2026-11-30"
+        },
+        {
+          "stage": "Technical Interview",
+          "at": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "ref": "app-025",
+      "candidateRef": "cand-025",
+      "jobRef": "job-02",
+      "source": "LinkedIn",
+      "createdAt": "2026-11-27",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-27"
+        },
+        {
+          "stage": "Recruiter Screen",
+          "at": "2026-11-29"
+        },
+        {
+          "stage": "Technical Interview",
+          "at": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "ref": "app-026",
+      "candidateRef": "cand-026",
+      "jobRef": "job-02",
+      "source": "LinkedIn",
+      "createdAt": "2026-11-10",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-10"
+        },
+        {
+          "stage": "Recruiter Screen",
+          "at": "2026-11-13"
+        },
+        {
+          "stage": "Technical Interview",
+          "at": "2026-11-18"
+        }
+      ]
+    },
+    {
+      "ref": "app-027",
+      "candidateRef": "cand-027",
+      "jobRef": "job-02",
+      "source": "LinkedIn",
+      "createdAt": "2026-11-30",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "ref": "app-028",
+      "candidateRef": "cand-028",
+      "jobRef": "job-02",
+      "source": "LinkedIn",
+      "createdAt": "2026-11-20",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "ref": "app-029",
+      "candidateRef": "cand-029",
+      "jobRef": "job-02",
+      "source": "LinkedIn",
+      "createdAt": "2026-12-03",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-12-03"
+        },
+        {
+          "stage": "Recruiter Screen",
+          "at": "2026-12-08"
+        },
+        {
+          "stage": "Technical Interview",
+          "at": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "ref": "app-030",
+      "candidateRef": "cand-030",
+      "jobRef": "job-02",
+      "source": "LinkedIn",
+      "createdAt": "2026-11-08",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-08"
+        }
+      ]
+    },
+    {
+      "ref": "app-031",
+      "candidateRef": "cand-031",
+      "jobRef": "job-02",
+      "source": "LinkedIn",
+      "createdAt": "2026-12-13",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "ref": "app-032",
+      "candidateRef": "cand-032",
+      "jobRef": "job-02",
+      "source": "Hacker News",
+      "createdAt": "2026-11-28",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-28"
+        },
+        {
+          "stage": "Recruiter Screen",
+          "at": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "ref": "app-033",
+      "candidateRef": "cand-033",
+      "jobRef": "job-02",
+      "source": "LinkedIn",
+      "createdAt": "2026-12-02",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "ref": "app-034",
+      "candidateRef": "cand-034",
+      "jobRef": "job-02",
+      "source": "Wellfound",
+      "createdAt": "2026-11-21",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-21"
+        },
+        {
+          "stage": "Recruiter Screen",
+          "at": "2026-11-27"
+        },
+        {
+          "stage": "Archived",
+          "at": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "ref": "app-035",
+      "candidateRef": "cand-035",
+      "jobRef": "job-03",
+      "source": "Referral",
+      "createdAt": "2026-11-18",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-18"
+        },
+        {
+          "stage": "Recruiter Screen",
+          "at": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "ref": "app-036",
+      "candidateRef": "cand-036",
+      "jobRef": "job-03",
+      "source": "Company Website",
+      "createdAt": "2026-11-29",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "ref": "app-037",
+      "candidateRef": "cand-037",
+      "jobRef": "job-03",
+      "source": "Company Website",
+      "createdAt": "2026-12-13",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "ref": "app-038",
+      "candidateRef": "cand-038",
+      "jobRef": "job-03",
+      "source": "Company Website",
+      "createdAt": "2026-11-08",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-08"
+        },
+        {
+          "stage": "Recruiter Screen",
+          "at": "2026-11-12"
+        },
+        {
+          "stage": "Technical Interview",
+          "at": "2026-11-14"
+        },
+        {
+          "stage": "Onsite",
+          "at": "2026-11-17"
+        },
+        {
+          "stage": "Archived",
+          "at": "2026-11-21"
+        }
+      ]
+    },
+    {
+      "ref": "app-039",
+      "candidateRef": "cand-039",
+      "jobRef": "job-03",
+      "source": "LinkedIn",
+      "createdAt": "2026-11-27",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "ref": "app-040",
+      "candidateRef": "cand-040",
+      "jobRef": "job-03",
+      "source": "Referral",
+      "createdAt": "2026-11-24",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "ref": "app-041",
+      "candidateRef": "cand-041",
+      "jobRef": "job-03",
+      "source": "Company Website",
+      "createdAt": "2026-11-27",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-27"
+        },
+        {
+          "stage": "Recruiter Screen",
+          "at": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "ref": "app-042",
+      "candidateRef": "cand-042",
+      "jobRef": "job-03",
+      "source": "Hacker News",
+      "createdAt": "2026-10-30",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-10-30"
+        },
+        {
+          "stage": "Recruiter Screen",
+          "at": "2026-11-02"
+        },
+        {
+          "stage": "Technical Interview",
+          "at": "2026-11-08"
+        }
+      ]
+    },
+    {
+      "ref": "app-043",
+      "candidateRef": "cand-043",
+      "jobRef": "job-03",
+      "source": "Agency",
+      "createdAt": "2026-11-18",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-18"
+        }
+      ]
+    },
+    {
+      "ref": "app-044",
+      "candidateRef": "cand-044",
+      "jobRef": "job-03",
+      "source": "LinkedIn",
+      "createdAt": "2026-11-12",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-12"
+        }
+      ]
+    },
+    {
+      "ref": "app-045",
+      "candidateRef": "cand-045",
+      "jobRef": "job-04",
+      "source": "Company Website",
+      "createdAt": "2026-11-09",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-09"
+        },
+        {
+          "stage": "Recruiter Screen",
+          "at": "2026-11-15"
+        },
+        {
+          "stage": "Technical Interview",
+          "at": "2026-11-19"
+        },
+        {
+          "stage": "Onsite",
+          "at": "2026-11-23"
+        },
+        {
+          "stage": "Archived",
+          "at": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "ref": "app-046",
+      "candidateRef": "cand-046",
+      "jobRef": "job-04",
+      "source": "Agency",
+      "createdAt": "2026-12-05",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "ref": "app-047",
+      "candidateRef": "cand-047",
+      "jobRef": "job-04",
+      "source": "Company Website",
+      "createdAt": "2026-11-02",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-02"
+        },
+        {
+          "stage": "Recruiter Screen",
+          "at": "2026-11-06"
+        },
+        {
+          "stage": "Technical Interview",
+          "at": "2026-11-12"
+        },
+        {
+          "stage": "Archived",
+          "at": "2026-11-15"
+        }
+      ]
+    },
+    {
+      "ref": "app-048",
+      "candidateRef": "cand-048",
+      "jobRef": "job-04",
+      "source": "LinkedIn",
+      "createdAt": "2026-11-11",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-11"
+        },
+        {
+          "stage": "Recruiter Screen",
+          "at": "2026-11-13"
+        }
+      ]
+    },
+    {
+      "ref": "app-049",
+      "candidateRef": "cand-049",
+      "jobRef": "job-04",
+      "source": "LinkedIn",
+      "createdAt": "2026-11-25",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-25"
+        },
+        {
+          "stage": "Recruiter Screen",
+          "at": "2026-12-01"
+        },
+        {
+          "stage": "Technical Interview",
+          "at": "2026-12-05"
+        },
+        {
+          "stage": "Onsite",
+          "at": "2026-12-11"
+        },
+        {
+          "stage": "Archived",
+          "at": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "ref": "app-050",
+      "candidateRef": "cand-050",
+      "jobRef": "job-04",
+      "source": "Agency",
+      "createdAt": "2026-11-07",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-07"
+        },
+        {
+          "stage": "Recruiter Screen",
+          "at": "2026-11-09"
+        },
+        {
+          "stage": "Technical Interview",
+          "at": "2026-11-15"
+        },
+        {
+          "stage": "Onsite",
+          "at": "2026-11-20"
+        },
+        {
+          "stage": "Offer",
+          "at": "2026-11-25"
+        },
+        {
+          "stage": "Hired",
+          "at": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "ref": "app-051",
+      "candidateRef": "cand-051",
+      "jobRef": "job-04",
+      "source": "LinkedIn",
+      "createdAt": "2026-11-08",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-08"
+        }
+      ]
+    },
+    {
+      "ref": "app-052",
+      "candidateRef": "cand-052",
+      "jobRef": "job-04",
+      "source": "Company Website",
+      "createdAt": "2026-11-28",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "ref": "app-053",
+      "candidateRef": "cand-053",
+      "jobRef": "job-04",
+      "source": "Company Website",
+      "createdAt": "2026-11-04",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "ref": "app-054",
+      "candidateRef": "cand-054",
+      "jobRef": "job-04",
+      "source": "Company Website",
+      "createdAt": "2026-11-01",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "ref": "app-055",
+      "candidateRef": "cand-055",
+      "jobRef": "job-04",
+      "source": "LinkedIn",
+      "createdAt": "2026-11-15",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-15"
+        },
+        {
+          "stage": "Recruiter Screen",
+          "at": "2026-11-21"
+        },
+        {
+          "stage": "Technical Interview",
+          "at": "2026-11-23"
+        }
+      ]
+    },
+    {
+      "ref": "app-056",
+      "candidateRef": "cand-056",
+      "jobRef": "job-04",
+      "source": "Wellfound",
+      "createdAt": "2026-11-11",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-11"
+        },
+        {
+          "stage": "Recruiter Screen",
+          "at": "2026-11-14"
+        },
+        {
+          "stage": "Technical Interview",
+          "at": "2026-11-19"
+        },
+        {
+          "stage": "Onsite",
+          "at": "2026-11-24"
+        },
+        {
+          "stage": "Archived",
+          "at": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "ref": "app-057",
+      "candidateRef": "cand-057",
+      "jobRef": "job-04",
+      "source": "LinkedIn",
+      "createdAt": "2026-11-16",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-16"
+        }
+      ]
+    },
+    {
+      "ref": "app-058",
+      "candidateRef": "cand-058",
+      "jobRef": "job-04",
+      "source": "Referral",
+      "createdAt": "2026-11-07",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-07"
+        },
+        {
+          "stage": "Recruiter Screen",
+          "at": "2026-11-09"
+        }
+      ]
+    },
+    {
+      "ref": "app-059",
+      "candidateRef": "cand-059",
+      "jobRef": "job-05",
+      "source": "Agency",
+      "createdAt": "2026-11-29",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-29"
+        },
+        {
+          "stage": "Recruiter Screen",
+          "at": "2026-12-04"
+        },
+        {
+          "stage": "Technical Interview",
+          "at": "2026-12-08"
+        },
+        {
+          "stage": "Onsite",
+          "at": "2026-12-10"
+        },
+        {
+          "stage": "Offer",
+          "at": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "ref": "app-060",
+      "candidateRef": "cand-060",
+      "jobRef": "job-05",
+      "source": "Referral",
+      "createdAt": "2026-11-16",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-16"
+        },
+        {
+          "stage": "Recruiter Screen",
+          "at": "2026-11-18"
+        },
+        {
+          "stage": "Technical Interview",
+          "at": "2026-11-20"
+        },
+        {
+          "stage": "Onsite",
+          "at": "2026-11-25"
+        },
+        {
+          "stage": "Offer",
+          "at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "ref": "app-061",
+      "candidateRef": "cand-061",
+      "jobRef": "job-05",
+      "source": "Company Website",
+      "createdAt": "2026-10-31",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-10-31"
+        }
+      ]
+    },
+    {
+      "ref": "app-062",
+      "candidateRef": "cand-062",
+      "jobRef": "job-05",
+      "source": "Company Website",
+      "createdAt": "2026-11-23",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-23"
+        },
+        {
+          "stage": "Recruiter Screen",
+          "at": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "ref": "app-063",
+      "candidateRef": "cand-063",
+      "jobRef": "job-05",
+      "source": "Referral",
+      "createdAt": "2026-11-06",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-06"
+        }
+      ]
+    },
+    {
+      "ref": "app-064",
+      "candidateRef": "cand-064",
+      "jobRef": "job-05",
+      "source": "Referral",
+      "createdAt": "2026-11-03",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-03"
+        },
+        {
+          "stage": "Recruiter Screen",
+          "at": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "ref": "app-065",
+      "candidateRef": "cand-065",
+      "jobRef": "job-05",
+      "source": "Agency",
+      "createdAt": "2026-11-19",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-19"
+        },
+        {
+          "stage": "Recruiter Screen",
+          "at": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "ref": "app-066",
+      "candidateRef": "cand-066",
+      "jobRef": "job-05",
+      "source": "Referral",
+      "createdAt": "2026-11-27",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "ref": "app-067",
+      "candidateRef": "cand-067",
+      "jobRef": "job-05",
+      "source": "LinkedIn",
+      "createdAt": "2026-12-07",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "ref": "app-068",
+      "candidateRef": "cand-068",
+      "jobRef": "job-05",
+      "source": "Company Website",
+      "createdAt": "2026-11-10",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-10"
+        }
+      ]
+    },
+    {
+      "ref": "app-069",
+      "candidateRef": "cand-069",
+      "jobRef": "job-05",
+      "source": "LinkedIn",
+      "createdAt": "2026-11-04",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-04"
+        },
+        {
+          "stage": "Recruiter Screen",
+          "at": "2026-11-09"
+        },
+        {
+          "stage": "Technical Interview",
+          "at": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "ref": "app-070",
+      "candidateRef": "cand-070",
+      "jobRef": "job-05",
+      "source": "LinkedIn",
+      "createdAt": "2026-12-13",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "ref": "app-071",
+      "candidateRef": "cand-071",
+      "jobRef": "job-06",
+      "source": "Referral",
+      "createdAt": "2026-10-31",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-10-31"
+        }
+      ]
+    },
+    {
+      "ref": "app-072",
+      "candidateRef": "cand-072",
+      "jobRef": "job-06",
+      "source": "LinkedIn",
+      "createdAt": "2026-11-25",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-25"
+        },
+        {
+          "stage": "Recruiter Screen",
+          "at": "2026-12-01"
+        },
+        {
+          "stage": "Technical Interview",
+          "at": "2026-12-03"
+        },
+        {
+          "stage": "Onsite",
+          "at": "2026-12-09"
+        },
+        {
+          "stage": "Offer",
+          "at": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "ref": "app-073",
+      "candidateRef": "cand-073",
+      "jobRef": "job-06",
+      "source": "LinkedIn",
+      "createdAt": "2026-11-12",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-12"
+        },
+        {
+          "stage": "Recruiter Screen",
+          "at": "2026-11-14"
+        },
+        {
+          "stage": "Technical Interview",
+          "at": "2026-11-16"
+        }
+      ]
+    },
+    {
+      "ref": "app-074",
+      "candidateRef": "cand-074",
+      "jobRef": "job-06",
+      "source": "Company Website",
+      "createdAt": "2026-12-02",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-12-02"
+        },
+        {
+          "stage": "Recruiter Screen",
+          "at": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "ref": "app-075",
+      "candidateRef": "cand-075",
+      "jobRef": "job-06",
+      "source": "Referral",
+      "createdAt": "2026-10-31",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-10-31"
+        },
+        {
+          "stage": "Recruiter Screen",
+          "at": "2026-11-02"
+        },
+        {
+          "stage": "Technical Interview",
+          "at": "2026-11-06"
+        },
+        {
+          "stage": "Onsite",
+          "at": "2026-11-10"
+        },
+        {
+          "stage": "Archived",
+          "at": "2026-11-13"
+        }
+      ]
+    },
+    {
+      "ref": "app-076",
+      "candidateRef": "cand-076",
+      "jobRef": "job-06",
+      "source": "Referral",
+      "createdAt": "2026-10-31",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-10-31"
+        }
+      ]
+    },
+    {
+      "ref": "app-077",
+      "candidateRef": "cand-077",
+      "jobRef": "job-06",
+      "source": "Hacker News",
+      "createdAt": "2026-11-10",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-10"
+        },
+        {
+          "stage": "Recruiter Screen",
+          "at": "2026-11-14"
+        },
+        {
+          "stage": "Technical Interview",
+          "at": "2026-11-19"
+        },
+        {
+          "stage": "Archived",
+          "at": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "ref": "app-078",
+      "candidateRef": "cand-078",
+      "jobRef": "job-06",
+      "source": "Agency",
+      "createdAt": "2026-11-29",
+      "stages": [
+        {
+          "stage": "Application Review",
+          "at": "2026-11-29"
+        }
+      ]
+    }
+  ]
+}

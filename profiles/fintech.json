@@ -1,0 +1,111 @@
+{
+  "profile": "fintech",
+  "displayName": "Series B fintech startup",
+  "locale": "en_US",
+  "dateWindowDays": 45,
+  "daysBetweenStages": [
+    2,
+    6
+  ],
+  "localCandidateShare": 0.6,
+  "locations": [
+    {
+      "name": "San Francisco, CA",
+      "city": "San Francisco",
+      "region": "CA",
+      "country": "USA",
+      "areaCode": "415"
+    },
+    {
+      "name": "New York, NY",
+      "city": "New York",
+      "region": "NY",
+      "country": "USA",
+      "areaCode": "212"
+    },
+    {
+      "name": "Austin, TX",
+      "city": "Austin",
+      "region": "TX",
+      "country": "USA",
+      "areaCode": "512"
+    }
+  ],
+  "teams": [
+    "Engineering",
+    "Product",
+    "Risk & Compliance",
+    "Sales",
+    "Data"
+  ],
+  "jobs": [
+    {
+      "title": "Senior Backend Engineer, Payments",
+      "team": "Engineering",
+      "location": "San Francisco, CA",
+      "employmentType": "FullTime",
+      "candidates": 20
+    },
+    {
+      "title": "Product Manager, Lending",
+      "team": "Product",
+      "location": "New York, NY",
+      "employmentType": "FullTime",
+      "candidates": 14
+    },
+    {
+      "title": "Compliance Analyst (BSA/AML)",
+      "team": "Risk & Compliance",
+      "location": "New York, NY",
+      "employmentType": "FullTime",
+      "candidates": 10
+    },
+    {
+      "title": "Account Executive, Mid-Market",
+      "team": "Sales",
+      "location": "Austin, TX",
+      "employmentType": "FullTime",
+      "candidates": 14
+    },
+    {
+      "title": "Data Analyst",
+      "team": "Data",
+      "location": "Austin, TX",
+      "employmentType": "FullTime",
+      "candidates": 12
+    },
+    {
+      "title": "Security Engineer (Contract)",
+      "team": "Engineering",
+      "location": "San Francisco, CA",
+      "employmentType": "Contract",
+      "candidates": 8
+    }
+  ],
+  "sources": {
+    "LinkedIn": 35,
+    "Referral": 25,
+    "Company Website": 15,
+    "Wellfound": 10,
+    "Agency": 10,
+    "Hacker News": 5
+  },
+  "stages": [
+    "Application Review",
+    "Recruiter Screen",
+    "Technical Interview",
+    "Onsite",
+    "Offer",
+    "Hired"
+  ],
+  "archivedStage": "Archived",
+  "funnel": {
+    "Application Review": 40,
+    "Recruiter Screen": 18,
+    "Technical Interview": 12,
+    "Onsite": 8,
+    "Offer": 3,
+    "Hired": 2,
+    "Archived": 17
+  }
+}
