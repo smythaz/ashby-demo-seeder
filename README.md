@@ -2,7 +2,7 @@
 
 **One command builds a realistic, repeatable recruiting demo environment for any industry.**
 
-**Watch the 5-minute walkthrough:** _link goes here_
+**Watch the 5-minute walkthrough:** https://www.loom.com/share/5f38cafc443049cdb23c12e3daa8e186 
 
 ---
 
