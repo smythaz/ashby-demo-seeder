@@ -1,6 +1,6 @@
 Ashby Demo Seeder
 
-Walkthrough video (3 min): link goes here
+Walkthrough video (3 min): placeholder
 
 A small tool that builds a realistic recruiting demo environment for a chosen industry, the same way every time. It generates jobs, candidates, applications, and hiring history for a regional hospital system or a fintech startup, checks that the data actually looks real, and loads it in the order an Ashby account needs.
 
