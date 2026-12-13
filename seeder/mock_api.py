@@ -263,7 +263,7 @@ def main():
     settings["fail_every"] = args.fail_every
 
     seed_reference_data()
-    print(f"Mock Ashby API on http://localhost:{args.port}  "
+    print(f"Mock Ashby API on http://127.0.0.1:{args.port}  "
           f"({len(ref['departments'])} teams, {len(ref['locations'])} locations, "
           f"{len(ref['plans'])} interview plans, {len(ref['stages'])} stages)")
     if args.fail_every:
