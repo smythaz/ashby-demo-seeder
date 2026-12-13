@@ -1,0 +1,35 @@
+{
+  "profile": "hospital",
+  "seed": 42,
+  "generatedAt": "2026-12-13",
+  "jobs": [
+    {"ref": "job-01", "title": "Registered Nurse, ICU", "team": "Nursing", "location": "Spokane, WA", "employmentType": "FullTime"},
+    {"ref": "job-02", "title": "Pharmacist", "team": "Pharmacy", "location": "Tacoma, WA", "employmentType": "FullTime"}
+  ],
+  "candidates": [
+    {"ref": "cand-001", "name": "Maria Lopez", "email": "maria.lopez@example.com", "phoneNumber": "509-555-0142",
+     "location": {"city": "Spokane", "region": "WA", "country": "USA"}},
+    {"ref": "cand-002", "name": "James Carter", "email": "james.carter@example.com", "phoneNumber": "253-555-0187",
+     "location": {"city": "Tacoma", "region": "WA", "country": "USA"}},
+    {"ref": "cand-003", "name": "Priya Nair", "email": "priya.nair@example.com", "phoneNumber": "206-555-0119",
+     "location": {"city": "Seattle", "region": "WA", "country": "USA"}}
+  ],
+  "applications": [
+    {"ref": "app-001", "candidateRef": "cand-001", "jobRef": "job-01", "source": "Referral", "createdAt": "2026-11-02",
+     "stages": [
+       {"stage": "Application Review", "at": "2026-11-02"},
+       {"stage": "Phone Screen", "at": "2026-11-06"}
+     ]},
+    {"ref": "app-002", "candidateRef": "cand-002", "jobRef": "job-02", "source": "Indeed", "createdAt": "2026-11-20",
+     "stages": [
+       {"stage": "Application Review", "at": "2026-11-20"}
+     ]},
+    {"ref": "app-003", "candidateRef": "cand-003", "jobRef": "job-01", "source": "LinkedIn", "createdAt": "2026-10-15",
+     "stages": [
+       {"stage": "Application Review", "at": "2026-10-15"},
+       {"stage": "Phone Screen", "at": "2026-10-20"},
+       {"stage": "Hiring Manager Interview", "at": "2026-10-27"},
+       {"stage": "Archived", "at": "2026-11-03"}
+     ]}
+  ]
+}
